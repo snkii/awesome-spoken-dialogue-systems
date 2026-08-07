@@ -156,6 +156,7 @@ This is a curation, not a collection. Only resources that meaningfully advance s
 - **[Awesome Speaker Diarization](https://github.com/wq2012/awesome-diarization)** ![GitHub stars](https://img.shields.io/github/stars/wq2012/awesome-diarization?style=social)
 
 ### Audio Understanding
+- **[Awesome Large Audio Language Models](https://github.com/snkii/awesome-lalm)** ![GitHub stars](https://img.shields.io/github/stars/snkii/awesome-lalm?style=social)
 - **[Awesome-Audio-LLM](https://github.com/AudioLLMs/Awesome-Audio-LLM)** ![GitHub stars](https://img.shields.io/github/stars/AudioLLMs/Awesome-Audio-LLM?style=social)
 
 ---
