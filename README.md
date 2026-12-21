@@ -123,6 +123,8 @@ This is a curation, not a collection. Only resources that meaningfully advance s
   They introduce Full-Duplex-Bench-v2 (FDB-v2), a streaming framework that integrates with an automated examiner that enforces staged goals under two pacing setups (Fast vs. Slow). 
 - **[ICASSP2026 HumDial Challenge](https://github.com/ASLP-lab/Hum-Dial?tab=readme-ov-file)**  
   The official GitHub repository for the ICASSP2026 HumDial Challenge. 
+- **[AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time? (arXiv'26)](https://arxiv.org/abs/2612.30293)**  
+  Replays multi-turn calls to test whether an assistant needs another search and whether the caller hears a correct answer before speaking again.
 
 ---
 
